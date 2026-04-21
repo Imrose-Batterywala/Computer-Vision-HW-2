@@ -1,0 +1,13 @@
+__pycache__
+/data/
+*.pyc
+
+# Training outputs and checkpoints
+/outputs/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+
+# Generated predictions
+/predictions.json
